@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795117561028,
+  "lastUpdate": 1796166718113,
   "repoUrl": "https://github.com/live-image-tracking-tools/traccuracy",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -28759,6 +28759,268 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0",
             "extra": "mean: 779.2812870000034 msec\nrounds: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "msschwartz21@gmail.com",
+            "name": "Morgan Schwartz",
+            "username": "msschwartz21"
+          },
+          "committer": {
+            "email": "msschwartz21@gmail.com",
+            "name": "Morgan Schwartz",
+            "username": "msschwartz21"
+          },
+          "distinct": true,
+          "id": "43d6336404264d83013770f56cfcb97f6bc47f81",
+          "message": "Add emojis to release notes template",
+          "timestamp": "2026-12-01T15:02:52-08:00",
+          "tree_id": "e3777ea615c8af06ace4d64a47cf6f10bc79e12b",
+          "url": "https://github.com/live-image-tracking-tools/traccuracy/commit/43d6336404264d83013770f56cfcb97f6bc47f81"
+        },
+        "date": 1796166717145,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/bench.py::test_load_gt_ctc_data[2d]",
+            "value": 0.27482034618153217,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 3.6387407770000095 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_load_gt_ctc_data[3d]",
+            "value": 0.09120198960584124,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 10.964673076999986 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_load_pred_ctc_data[2d]",
+            "value": 1.2900889563552653,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 775.1403460000006 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_load_points",
+            "value": 13.55256474480531,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012394359801743927",
+            "extra": "mean: 73.78677164285818 msec\nrounds: 14"
+          },
+          {
+            "name": "tests/bench.py::test_load_napari",
+            "value": 12.837595192419796,
+            "unit": "iter/sec",
+            "range": "stddev: 0.02762033730346129",
+            "extra": "mean: 77.8962091428517 msec\nrounds: 14"
+          },
+          {
+            "name": "tests/bench.py::test_load_napari_implicit_seg",
+            "value": 9.059602951568683,
+            "unit": "iter/sec",
+            "range": "stddev: 0.03184036883243656",
+            "extra": "mean: 110.38011327271781 msec\nrounds: 11"
+          },
+          {
+            "name": "tests/bench.py::test_ctc_checks[2d]",
+            "value": 1.367432740114836,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003426347426513157",
+            "extra": "mean: 731.2973945000181 msec\nrounds: 2"
+          },
+          {
+            "name": "tests/bench.py::test_ctc_checks[3d]",
+            "value": 0.06579508532539473,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 15.19870359700002 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_ctc_matcher[2d]",
+            "value": 9.140042803549772,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 109.40867800002252 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_ctc_matcher[3d]",
+            "value": 1.8927216641385878,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 528.3397020000393 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_ctc_metrics[2d]",
+            "value": 12.099562996452509,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 82.647613000006 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_ctc_metrics[3d]",
+            "value": 3.942734898248928,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 253.6310520000029 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_iou_matcher[2d]",
+            "value": 8.781524024711176,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 113.87545000002319 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_iou_matcher[3d]",
+            "value": 1.8785374574487737,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 532.3290180000413 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_point_matcher[2d]",
+            "value": 19.167862517654353,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 52.17065800002274 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_point_matcher[3d]",
+            "value": 6.571693818134679,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 152.1677709999949 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_point_seg_matcher[2d]",
+            "value": 63.315126857580296,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 15.794013999993695 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_point_seg_matcher[3d]",
+            "value": 16.4681987965166,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 60.72309500001438 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_iou_div_metrics[2d]",
+            "value": 16.34919259511319,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 61.165100000039274 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_iou_div_metrics[3d]",
+            "value": 5.287692565602772,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 189.11840799995616 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_basic_metrics[2d]",
+            "value": 16.77276756015831,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 59.620452999979534 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_basic_metrics[3d]",
+            "value": 5.516868728144583,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 181.26224299999194 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_overlap_metrics[2d]",
+            "value": 5.998002976901818,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 166.72215800008416 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_overlap_metrics[3d]",
+            "value": 2.0362357850429644,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 491.1022620000267 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_cca_metric[2d]",
+            "value": 0.5309697093536393,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 1.883346606000032 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_cca_metric[3d]",
+            "value": 12.948339491981168,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 77.22998000008374 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_chota_metric[2d]",
+            "value": 2.862093698644858,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 349.39457100006166 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_chota_metric[3d]",
+            "value": 1.3499846597191612,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 740.7491580000851 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_complete_tracks_metric[2d]",
+            "value": 7.664510164759939,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 130.47148199996172 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_complete_tracks_metric[3d]",
+            "value": 2.528315522046079,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 395.52025499995125 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_complete_tracks_by_length_metric[2d]",
+            "value": 2.694997682477103,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 371.05783300000894 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_complete_tracks_by_length_metric[3d]",
+            "value": 0.6655718493393991,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 1.502467390999982 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_swedj_metric[2d]",
+            "value": 5.5420827830992065,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 180.43757899999946 msec\nrounds: 1"
+          },
+          {
+            "name": "tests/bench.py::test_swedj_metric[3d]",
+            "value": 1.1504395135090517,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 869.2330090000269 msec\nrounds: 1"
           }
         ]
       }
