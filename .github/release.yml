@@ -3,24 +3,27 @@ changelog:
     - title: '✨ Features'
       labels:
         - 'feature'
-        - 'enhancement'
+        - ':star: enhancement'
     - title: '🚀 Performance'
       labels:
-        - 'performance'
+        - ':zap: performance'
     - title: '🐛 Bug Fixes'
       labels:
         - 'fix'
         - 'bugfix'
-        - 'bug'
+        - ':bug: bug'
         - 'hotfix'
     - title: '🧰 Maintenance'
       labels:
         - 'chore'
         - 'dependencies'
-        - 'tests'
+        - ':wrench: dependencies'
+        - ':test_tube: tests'
+        - ':hammer: maintenance'
+        - ':rocket: CI'
     - title: '📚️ Documentation'
       labels:
-        - 'documentation'
+        - ':memo: documentation'
     - title: 'Miscellaneous'
       labels:
         - '*'
